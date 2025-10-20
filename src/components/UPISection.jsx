@@ -300,7 +300,7 @@ const PaymentSection = () => {
                   <span>Processing...</span>
                 </div>
               ) : (
-                'Donate Now 🪔'
+                'Send Blessings to Kittu'
               )}
             </motion.button>
           </motion.div>
