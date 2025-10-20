@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import Hero from './components/Hero'
-import UPISection from './components/UPISection'
+import PaymentSection from './components/UPISection'
 import Fireworks from './components/Fireworks'
 import DiyaDecorations from './components/DiyaDecorations'
 
@@ -18,7 +18,7 @@ function App() {
         className="relative z-10"
       >
         <Hero />
-        <UPISection />
+        <PaymentSection />
       </motion.div>
       
       {/* Animated Diya Decorations */}
